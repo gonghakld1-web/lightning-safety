@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- 낙뢰안전지키미 앱 아이콘 B안 "먹구름 + 안전 체크" (사용자 승인 2026-12-19)
+       색: 바탕 #2563EB, 구름 흰색, 번개 #FFC83D, 체크 #16A34A -->
+  <rect width="512" height="512" fill="#2563EB"/>
+  <!-- 구름 -->
+  <g fill="#ffffff">
+    <circle cx="268" cy="182" r="78"/>
+    <circle cx="186" cy="214" r="52"/>
+    <circle cx="340" cy="222" r="46"/>
+    <rect x="150" y="214" width="234" height="80" rx="36"/>
+  </g>
+  <!-- 번개 -->
+  <path d="M262 286 L206 384 L246 384 L218 462 L300 352 L260 352 L290 286 Z" fill="#FFC83D"/>
+  <!-- 안전 체크 -->
+  <circle cx="352" cy="330" r="54" fill="#16A34A" stroke="#ffffff" stroke-width="10"/>
+  <path d="M324 332 L344 352 L382 312" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

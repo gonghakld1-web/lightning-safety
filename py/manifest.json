@@ -1,0 +1,14 @@
+{
+ "files": [
+  "backend/browser_engine.py",
+  "backend/calculations.py",
+  "backend/comparison.py",
+  "backend/data_processing.py",
+  "backend/geometry.py",
+  "backend/protection.py",
+  "backend/service.py",
+  "backend/verification.py",
+  "data/lightning_by_district_2016-2025.csv",
+  "data/lightning_seoul_monthly_2016-2025.csv"
+ ]
+}
