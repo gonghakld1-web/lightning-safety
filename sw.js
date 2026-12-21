@@ -1,5 +1,5 @@
 // 서비스 워커: 앱 파일을 휴대폰에 저장해 두고(오프라인 사용), 새 버전을 올리면 바꿔 넣는다.
-// f27e8f3a0c2f은 빌드할 때 scripts/finish-app.mjs가 채운다.
+// c3b977e449cd은 빌드할 때 scripts/finish-app.mjs가 채운다.
 const CACHE = "lightning-safety-__VERSION__";
 
 self.addEventListener("install", (event) => {
